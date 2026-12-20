@@ -27,6 +27,16 @@ Change options with `Ambermoon_Mod_Settings.exe` (Windows) or by editing `Mods\k
 - Gold per step: 1000 / 2000 / 3000 / 5000 (adjustable)
 - Glowing auras on the item picture: white, blue, red, gold, with 1 to 4 stars
 
+![Enchanted Langschwert, Kampfaxt, Kampfhammer and Langbogen: normal, +1, +2, +3, +4](images/enchant_auras.png)
+
+*Normal, +1, +2, +3, +4 (last column: an alternative +4 style that was not used).*
+
+<details><summary>All weapons</summary>
+
+![All weapons: normal, +1, +2, +3](images/enchant_all_weapons.png)
+
+</details>
+
 ### New game
 - **Hero creation** – choose one of the 9 classes, roll attributes and skills (R = reroll) and spend 25 bonus points on attribute maximums (keys 1–8)
 
@@ -42,10 +52,22 @@ Change options with `Ambermoon_Mod_Settings.exe` (Windows) or by editing `Mods\k
 - **Item changes** (`assets\items`): all items weigh nothing, many items cannot break, and some item flags are changed
 - Optional: auto-identify all items, light food, missing-text fixes
 
+![Spell scrolls: normal and with checkmark](images/scroll_checkmarks.png)
+
+*Spell scrolls without and with the checkmark (the mod uses the last column).*
+
 ### Atmosphere
 - **Weather by season** on outdoor 2D maps – animated rain, snow and fog – ⚠️ *the weather still changes too often, will be fixed later*
 - **Blue nights** – outdoors the black circle is replaced by a dark blue tint; dungeons keep the light circle with a soft edge
 - **Silver interface** – frame, windows and buttons in silver instead of stone
+
+| Rain (preview) | Snow (preview) |
+|---|---|
+| ![Rain](images/weather_rain.gif) | ![Snow](images/weather_snow.png) |
+
+![Blue night (preview)](images/blue_night.png)
+
+*Previews drawn on in-game screenshots while designing the effects; in the game they look very close to this.*
 
 ## Notes
 - The mod adds its own items (enchanted weapon copies). Saves that contain them need the mod to load.
