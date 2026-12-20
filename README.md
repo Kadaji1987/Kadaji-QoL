@@ -48,7 +48,7 @@ Change options with `Ambermoon_Mod_Settings.exe` (Windows) or by editing `Mods\k
 - **Silver interface** – frame, windows and buttons in silver instead of stone
 
 ## Notes
-- The mod adds its own items (enchanted weapon copies, spear and lances). Saves that contain them need the mod to load.
+- The mod adds its own items (enchanted weapon copies). Saves that contain them need the mod to load.
 - The item changes in `assets\items` apply to every game started with the mod. Delete that folder if you do not want them.
 
 Thanks to Pyrdacor for Ambermoon.net and its mod support.
