@@ -18,7 +18,7 @@ Change options with `Ambermoon_Mod_Settings.exe` (Windows) or by editing `Mods\k
 - **Auto-heal after battle** – the party recovers a set % of LP/SP after a won fight, with floating numbers over the portraits
 - **Monster HP bars** – a thin bar under each monster in the battle grid (green → yellow → red)
 - **Difficulty** – Easy / Normal / Hard at game start (monster HP and physical damage)
-- **Auto battle: back row stays** – back-row characters defend instead of walking forward – *needs more testing, may still need fixing*
+- **Auto battle: back row stays** – back-row characters defend instead of walking forward – ⚠️*needs more testing, may still need fixing*
 - **Level-up gains** – the level-up window shows "+X" behind LP, SP, SLP, TP and attacks per round
 - Optional: infinite ammo, lower SP cost (shown in the spell list), more random encounters on chosen maps
 
@@ -43,7 +43,7 @@ Change options with `Ambermoon_Mod_Settings.exe` (Windows) or by editing `Mods\k
 - Optional: auto-identify all items, light food, missing-text fixes
 
 ### Atmosphere
-- **Weather by season** on outdoor 2D maps – animated rain, snow and fog – *the weather still changes too often, will be fixed later*
+- **Weather by season** on outdoor 2D maps – animated rain, snow and fog – ⚠️ *the weather still changes too often, will be fixed later*
 - **Blue nights** – outdoors the black circle is replaced by a dark blue tint; dungeons keep the light circle with a soft edge
 - **Silver interface** – frame, windows and buttons in silver instead of stone
 
